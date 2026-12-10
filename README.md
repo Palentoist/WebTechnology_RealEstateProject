@@ -489,17 +489,8 @@ This project is open-sourced software licensed under the [MIT license](https://o
 
 ## 👥 Team
 
-- **Project Lead**: [Your Name]
-- **Developers**: [Team Members]
-- **Contributors**: See [CONTRIBUTORS.md](CONTRIBUTORS.md)
-
-## 📞 Support
-
-For support and questions:
-
-- **Email**: support@realestate.com
-- **Documentation**: [Link to docs]
-- **Issues**: [GitHub Issues](https://github.com/Palentoist/WebTechnology_RealEstateProject/issues)
+- **Project Lead**: [Shawaiz Ali]
+- **Developers**: [Shawaiz, Muhammad, Rafia, Minahil, Aira]
 
 ## 🗺️ Roadmap
 
